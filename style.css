@@ -10,9 +10,6 @@ body {
 }
 
 h1 {
-    margin-top: 35px;
-    margin-left: 50px;
-    margin-bottom: 10px;
     font-size: 15px;
     font-family: monospace;
 }
@@ -81,7 +78,7 @@ ul {
 
 .left {
     position: absolute;
-    height: 270px;
+    height: 200px;
     width: 100%;
     background-color: tomato;
     overflow-y: hidden;
@@ -89,9 +86,9 @@ ul {
 
 .right {
     position: absolute;
-    height: calc(100% - 280px);
+    height: calc(100% - 210px);
     width: 100%;
-    top: 280px;
+    top: 210px;
     overflow-y: scroll;
     background-color: white;
 }
@@ -128,7 +125,9 @@ img {
 .bookimg {
     display: flex;
     overflow-y: auto;
+    padding-top: 50px;
     margin: 10px;
+    gap: 0.5px;
 }
 
 @media screen and (max-width: 700px) {
@@ -140,16 +139,16 @@ body {
 .bookimg {
     display: auto;
     overflow-y: auto;
-    gap: 2px;
+    gap: 1px;
 }
 
 img {
-    height: 150px;
+    height: 300px;
 }
 
 .left {
     position: absolute;
-    height: 200px;
+    height: 250px;
     width: 100%;
     background-color: tomato;
     display: flex;
@@ -158,9 +157,9 @@ img {
 
 .right {
     position: absolute;
-    height: calc(100% - 210px);
+    height: calc(100% - 260px);
     width: 100%;
-    top: 210px;
+    top: 260px;
     margin-left: 0px;
     overflow-y: scroll;
     background-color: Thistle;
