@@ -7,6 +7,7 @@
 body {
     font-family: monospace;
     overflow-y: hidden;
+    background-color: Thistle;
 }
 
 h1 {
@@ -22,7 +23,8 @@ li {
 
 marquee {
     font-size: 25px;
-    background-color: tomato;
+    background-color: transparent;
+    top: 15px;
     position: fixed;
 }
 
@@ -69,6 +71,7 @@ details {
 
 ul {
     list-style: none;
+    margin-top: 10px;
 }
 
 .except {
@@ -78,17 +81,19 @@ ul {
 
 .left {
     position: absolute;
-    height: 200px;
-    width: 100%;
+    top: 200px;
+    bottom: 10px;
+    width: 400px;
     background-color: tomato;
-    overflow-y: hidden;
+    overflow-y: scroll;
+    margin: 20px;
 }
 
 .right {
     position: absolute;
-    height: calc(100% - 210px);
-    width: 100%;
-    top: 210px;
+    left: 350px;
+    height: 100%;
+    width: calc(100% - 500px);
     overflow-y: scroll;
     background-color: white;
 }
@@ -105,7 +110,7 @@ ul {
 }
 
 .click:hover {
-    display: hidden;
+    background-color: white;
 }
 
 .memo {
@@ -148,19 +153,17 @@ img {
 
 .left {
     position: absolute;
-    height: 250px;
-    width: 100%;
+    height: calc(100% - 100px);
+    width: 500px;
     background-color: tomato;
-    display: flex;
     overflow-y: scroll;
 }
 
 .right {
     position: absolute;
-    height: calc(100% - 260px);
+    height: calc(100% - 100px);
     width: 100%;
-    top: 260px;
-    margin-left: 0px;
+    top: 200px;
     overflow-y: scroll;
     background-color: Thistle;
 }
@@ -176,10 +179,16 @@ img {
 .content:target {
     display: block;
 }
-}
 
 mark {
     background-color: white;
 }
+
+/*marquee {
+    font-size: 25px;
+    background-color: transparent;
+    bottom: 15px;
+    position: fixed;
+}*/
 
 }
